@@ -1,0 +1,21 @@
+Command: ninja all
+Loading defaults file /home/relog/esp_touch/sdkconfig.defaults...
+info: /tmp/kconfgen_tmprg2u0uzt:16 CONFIG_ESP32S3_DEFAULT_CPU_FREQ_240 was replaced with CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ_240
+info: /tmp/kconfgen_tmprg2u0uzt:17 CONFIG_ESP32S3_DEFAULT_CPU_FREQ_MHZ was replaced with CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ
+Configuration Report                                                            
+ ────────────────────────────────────────────────────────────────────────────── 
+   Parser Version: 1                                                            
+   Verbosity: default                                                           
+   Defaults policy: sdkconfig                                                   
+   Status: Finished with notifications                                          
+                                                                                
+  Disabled Symbols/Choices With User-Set Value                                  
+   ──────────────────────────────────────────────────────────────────────────   
+    * ESP_COEX_EXTERNAL_COEXIST_ENABLE (defined at                              
+    /home/relog/.espressif/v6.0.1/esp-idf/components/esp_coex/Kconfig:23)       
+    with user-set value n from /home/relog/esp_touch/sdkconfig                  
+    * ESP_CONSOLE_UART_BAUDRATE (defined at                                     
+    /home/relog/.espressif/v6.0.1/esp-idf/components/esp_stdio/Kconfig:150)     
+    with user-set value 115200 from /home/relog/esp_touch/sdkconfig             
+   ──────────────────────────────────────────────────────────────────────────   
+ ────────────────────────────────────────────────────────────────────────────── 

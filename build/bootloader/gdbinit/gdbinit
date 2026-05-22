@@ -1,0 +1,2 @@
+source /home/relog/esp_touch/build/bootloader/gdbinit/symbols
+source /home/relog/esp_touch/build/bootloader/gdbinit/connect

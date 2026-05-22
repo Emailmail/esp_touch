@@ -1,0 +1,22 @@
+Command: cmake -G Ninja -B /home/relog/esp_touch/build -DPYTHON_DEPS_CHECKED=1 -DPYTHON=/home/relog/.espressif/python_env/idf6.0_py3.12_env/bin/python -DESP_PLATFORM=1 -DCCACHE_ENABLE=False /home/relog/esp_touch
+Loading defaults file /home/relog/esp_touch/sdkconfig.defaults...
+info: /tmp/kconfgen_tmpgwwvyvda:28 CONFIG_ESP32S3_DEFAULT_CPU_FREQ_240 was replaced with CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ_240
+info: /tmp/kconfgen_tmpgwwvyvda:29 CONFIG_ESP32S3_DEFAULT_CPU_FREQ_MHZ was replaced with CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ
+warning: unknown kconfig symbol 'ESP32_DEFAULT_CPU_FREQ_240' assigned to 'y' in /home/relog/esp_touch/sdkconfig.defaults
+warning: unknown kconfig symbol 'ESP32_DEFAULT_CPU_FREQ_MHZ' assigned to '240' in /home/relog/esp_touch/sdkconfig.defaults
+warning: unknown kconfig symbol 'ESP32S2_DEFAULT_CPU_FREQ_240' assigned to 'y' in /home/relog/esp_touch/sdkconfig.defaults
+warning: unknown kconfig symbol 'ESP32S2_DEFAULT_CPU_FREQ_MHZ' assigned to '240' in /home/relog/esp_touch/sdkconfig.defaults
+Configuration Report                                                            
+ ────────────────────────────────────────────────────────────────────────────── 
+   Parser Version: 1                                                            
+   Verbosity: default                                                           
+   Defaults policy: sdkconfig                                                   
+   Status: Finished with notifications                                          
+                                                                                
+  Disabled Symbols/Choices With User-Set Value                                  
+   ──────────────────────────────────────────────────────────────────────────   
+    * ESP_CONSOLE_UART_BAUDRATE (defined at                                     
+    /home/relog/.espressif/v6.0.1/esp-idf/components/esp_stdio/Kconfig:150)     
+    with user-set value 115200 from /home/relog/esp_touch/sdkconfig             
+   ──────────────────────────────────────────────────────────────────────────   
+ ────────────────────────────────────────────────────────────────────────────── 
